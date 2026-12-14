@@ -3,6 +3,6 @@
 		"openspec": "openspec"
 	},
 	"devDependencies": {
-		"@fission-ai/openspec": "2.1.1"
+		"@fission-ai/openspec": "2.3.0"
 	}
 }
