@@ -18,8 +18,9 @@ A Jetpack Compose library for displaying changelogs in Android applications. Thi
 ## Requirements
 
 - **Min SDK**: 24 (Android 7.0)
-- **Kotlin**: 2.0.21+
-- **Jetpack Compose**: UI 1.9.4+, Material3 1.4.0+
+- **Compile SDK**: 37.1+ (`compileSdk { version = release(37) { minorApiLevel = 1 } }`)
+- **Kotlin**: 2.4.21+
+- **Jetpack Compose**: UI 1.13.1+, Material3 1.4.0+
 
 ## Installation
 

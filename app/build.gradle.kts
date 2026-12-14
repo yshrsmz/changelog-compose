@@ -7,7 +7,11 @@ plugins {
 
 android {
     namespace = "com.codingfeline.changelog.sample"
-    compileSdk = 37
+    compileSdk {
+        version = release(37) {
+            minorApiLevel = 1
+        }
+    }
 
     defaultConfig {
         applicationId = "com.codingfeline.changelog.sample"

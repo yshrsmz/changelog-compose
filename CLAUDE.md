@@ -45,10 +45,10 @@ This is a multi-module Android project that provides a Jetpack Compose library f
 - **Group ID**: `com.codingfeline.changelog`
 - **Artifact ID**: `changelog-compose`
 - **Min SDK**: 24 (Android 7.0) for library, 26 (Android 8.0) for sample app
-- **Target SDK**: 37 / **Compile SDK**: 37
-- **Kotlin**: 2.0.21
+- **Target SDK**: 37 / **Compile SDK**: 37.1
+- **Kotlin**: 2.4.21
 - **Java**: 11
-- **Compose UI**: 1.9.4
+- **Compose UI**: 1.13.1
 - **Material3**: 1.4.0
 
 ## Build Commands
