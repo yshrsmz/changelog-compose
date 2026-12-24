@@ -1,5 +1,23 @@
 # Changelog
 
+## [1.2.0](https://github.com/yshrsmz/changelog-compose/compare/changelog-compose-v1.1.0...changelog-compose-v1.2.0) (2026-12-24)
+
+
+### Features
+
+* **deps:** update composeui to v1.13.1 ([#171](https://github.com/yshrsmz/changelog-compose/issues/171)) ([d683d05](https://github.com/yshrsmz/changelog-compose/commit/d683d05598c52800394891d71c968eac6f245337))
+
+
+### Bug Fixes
+
+* **deps:** update dependency androidx.compose.material3:material3 to v1.5.0 ([#173](https://github.com/yshrsmz/changelog-compose/issues/173)) ([c4061a8](https://github.com/yshrsmz/changelog-compose/commit/c4061a8799cad8ebdbd6be3b58b90da0d535d6e2))
+* **deps:** update dependency androidx.core:core to v1.20.0 ([#178](https://github.com/yshrsmz/changelog-compose/issues/178)) ([f1325cd](https://github.com/yshrsmz/changelog-compose/commit/f1325cd1cc014f81019e754511294ce75854f90d))
+* **deps:** update dependency androidx.lifecycle:lifecycle-viewmodel-compose to v2.11.1 ([#166](https://github.com/yshrsmz/changelog-compose/issues/166)) ([8d90e33](https://github.com/yshrsmz/changelog-compose/commit/8d90e331567f2e185ecf5a1fe3bad9a78f0887fe))
+* **deps:** update dependency io.mockk:mockk to v1.14.12 ([#155](https://github.com/yshrsmz/changelog-compose/issues/155)) ([423f3d6](https://github.com/yshrsmz/changelog-compose/commit/423f3d64413799ff7f65a98e84d20f67fc890b45))
+* **deps:** update dependency io.mockk:mockk to v1.14.13 ([#172](https://github.com/yshrsmz/changelog-compose/issues/172)) ([74d5b88](https://github.com/yshrsmz/changelog-compose/commit/74d5b88a63920ae9328ee688357a6b5e8c699a72))
+* **deps:** update dependency org.robolectric:robolectric to v4.18.1 ([#162](https://github.com/yshrsmz/changelog-compose/issues/162)) ([c90778f](https://github.com/yshrsmz/changelog-compose/commit/c90778f3eedecf6c3122946bff65588e154b6163))
+* **deps:** update lifecycle to v2.11.1 ([#169](https://github.com/yshrsmz/changelog-compose/issues/169)) ([578f470](https://github.com/yshrsmz/changelog-compose/commit/578f47026fa859ffd1211bf2ac313f721818dd07))
+
 ## [1.1.0](https://github.com/yshrsmz/changelog-compose/compare/changelog-compose-v1.0.1...changelog-compose-v1.1.0) (2026-10-30)
 
 
